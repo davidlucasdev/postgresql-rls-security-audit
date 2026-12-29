@@ -1,0 +1,7 @@
+BEGIN;
+
+GRANT INSERT, UPDATE, DELETE
+ON public.orders
+TO rls_app;
+
+COMMIT;

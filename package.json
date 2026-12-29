@@ -1,0 +1,28 @@
+{
+  "name": "rls-audit-demo",
+  "version": "1.0.0",
+  "description": "PostgreSQL multi-tenant Row-Level Security audit demo with JWT validation and automated security tests",
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "keywords": [
+    "postgresql",
+    "rls",
+    "database-security",
+    "multi-tenant",
+    "jwt",
+    "typescript",
+    "security-audit"
+  ],
+  "type": "commonjs",
+  "dependencies": {
+    "jose": "^6.3.1",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}
